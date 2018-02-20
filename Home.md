@@ -16,5 +16,5 @@ second
 + list 3
 
 1. edie
-  1.1 den
-  1.2 chari
+1. den
+  1.chari
