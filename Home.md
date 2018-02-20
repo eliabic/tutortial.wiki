@@ -18,3 +18,7 @@ second
 1. edie
 1. den
    1. chari
+
+def func():
+print "we go ...."
+print "seoul"
