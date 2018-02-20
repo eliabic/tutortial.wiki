@@ -20,5 +20,5 @@ second
    1. chari
 
 def func():
-print "we go ...."
-print "seoul"
+    print "we go ...."
+    print "seoul"
