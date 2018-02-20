@@ -26,4 +26,4 @@ def func():
 ```
 ---------------------
 
-** check bold **
+**check bold**
